@@ -1,0 +1,14 @@
+cache/
+out/
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+.env
+morse-service/.env
+frontend/.env
+morse-service/node_modules/
+morse-service/dist/
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+.hallmark/
