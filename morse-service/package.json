@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "init-publication": "tsx src/initPublication.ts",
-    "dev": "tsx src/server.ts",
+    "init-publication": "node --env-file-if-exists=.env --import tsx src/initPublication.ts",
+    "dev": "node --env-file-if-exists=.env --import tsx src/server.ts",
     "build": "tsc --noEmit"
   },
   "dependencies": {

@@ -1,0 +1,12 @@
+{
+  "name": "eutychia-arc-walrus",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "npm --prefix morse-service install && npm --prefix frontend install",
+    "init-publication": "npm --prefix morse-service run init-publication",
+    "morse": "npm --prefix morse-service run dev",
+    "web": "npm --prefix frontend run dev",
+    "build": "npm --prefix morse-service run build && npm --prefix frontend run build"
+  }
+}
